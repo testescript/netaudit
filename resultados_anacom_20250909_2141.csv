@@ -1,0 +1,4 @@
+timestamp,server,download,upload,ping,conforme,horario_ponta,download_contratado,upload_contratado
+2025-09-09 21:40:10,fdcservers.net,533.1,408.65,13.09,Sim,Sim,100,20
+2025-09-09 21:40:48,fdcservers.net,398.52,383.67,13.46,Sim,Sim,100,20
+2025-09-09 21:41:12,fdcservers.net,625.81,388.1,12.64,Sim,Sim,100,20
